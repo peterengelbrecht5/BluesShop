@@ -1,0 +1,2 @@
+# BluesShop
+Ecom Platform
